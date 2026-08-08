@@ -1,0 +1,5183 @@
+{
+    "env_state": {
+        "polygon": [
+            {
+                "position": {
+                    "0": 2.5,
+                    "1": -4.8
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 0
+                },
+                "angular_velocity": 0,
+                "rotation": 0,
+                "inverse_mass": 0,
+                "inverse_inertia": 0,
+                "restitution": 1,
+                "friction": 1,
+                "vertices": {
+                    "0": {
+                        "0": 2.5,
+                        "1": 5.2
+                    },
+                    "1": {
+                        "0": 2.5,
+                        "1": -5.2
+                    },
+                    "2": {
+                        "0": -2.5,
+                        "1": -5.2
+                    },
+                    "3": {
+                        "0": -2.5,
+                        "1": 5.2
+                    }
+                },
+                "n_vertices": 4,
+                "radius": 0.1,
+                "collision_mode": 1,
+                "active": true,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 0,
+                    "1": 0
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 0
+                },
+                "angular_velocity": 0,
+                "rotation": 0,
+                "inverse_mass": 0,
+                "inverse_inertia": 0,
+                "restitution": 1,
+                "friction": 1,
+                "vertices": {
+                    "0": {
+                        "0": -5,
+                        "1": 5
+                    },
+                    "1": {
+                        "0": 0,
+                        "1": 5
+                    },
+                    "2": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "3": {
+                        "0": -5,
+                        "1": 0
+                    }
+                },
+                "n_vertices": 4,
+                "radius": 0,
+                "collision_mode": 1,
+                "active": true,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 0,
+                    "1": 0
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 0
+                },
+                "angular_velocity": 0,
+                "rotation": 0,
+                "inverse_mass": 0,
+                "inverse_inertia": 0,
+                "restitution": 1,
+                "friction": 1,
+                "vertices": {
+                    "0": {
+                        "0": 5,
+                        "1": 5
+                    },
+                    "1": {
+                        "0": 10,
+                        "1": 5
+                    },
+                    "2": {
+                        "0": 10,
+                        "1": 0
+                    },
+                    "3": {
+                        "0": 5,
+                        "1": 0
+                    }
+                },
+                "n_vertices": 4,
+                "radius": 0,
+                "collision_mode": 1,
+                "active": true,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 2.5,
+                    "1": 10.2
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 0
+                },
+                "angular_velocity": 0,
+                "rotation": 0,
+                "inverse_mass": 0,
+                "inverse_inertia": 0,
+                "restitution": 1,
+                "friction": 1,
+                "vertices": {
+                    "0": {
+                        "0": 2.5,
+                        "1": 5.2
+                    },
+                    "1": {
+                        "0": 2.5,
+                        "1": -5.2
+                    },
+                    "2": {
+                        "0": -2.5,
+                        "1": -5.2
+                    },
+                    "3": {
+                        "0": -2.5,
+                        "1": 5.2
+                    }
+                },
+                "n_vertices": 4,
+                "radius": 0,
+                "collision_mode": 1,
+                "active": true,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 3.5837265458360386,
+                    "1": 1.3367177805640518
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 0
+                },
+                "angular_velocity": -4.78,
+                "rotation": 3.9269908169872414,
+                "inverse_mass": 2.347119411431806,
+                "inverse_inertia": 25.08718173344425,
+                "restitution": 0.9,
+                "friction": 1,
+                "vertices": {
+                    "0": {
+                        "0": 0.4813664636996958,
+                        "1": 0.22127329457450573
+                    },
+                    "1": {
+                        "0": 0.4813664636996958,
+                        "1": -0.22127328927642598
+                    },
+                    "2": {
+                        "0": -0.48136645555496227,
+                        "1": -0.22127328927642598
+                    },
+                    "3": {
+                        "0": -0.48136645555496227,
+                        "1": 0.22127329457450573
+                    }
+                },
+                "n_vertices": 4,
+                "radius": 0.1,
+                "collision_mode": 1,
+                "active": false,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 2.171972066962793,
+                    "1": 1.7954192321565945
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 0
+                },
+                "angular_velocity": 2.42,
+                "rotation": 2.356194490192345,
+                "inverse_mass": 2.428196721311476,
+                "inverse_inertia": 26.82514349593347,
+                "restitution": 0.9,
+                "friction": 1,
+                "vertices": {
+                    "0": {
+                        "0": 0.21739130083078118,
+                        "1": 0.47360247776314957
+                    },
+                    "1": {
+                        "0": 0.21739130083078118,
+                        "1": -0.47360249118094977
+                    },
+                    "2": {
+                        "0": -0.21739130786487093,
+                        "1": -0.47360249118094977
+                    },
+                    "3": {
+                        "0": -0.21739130786487093,
+                        "1": 0.47360247776314957
+                    }
+                },
+                "n_vertices": 4,
+                "radius": 0.1,
+                "collision_mode": 1,
+                "active": true,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 3.562661495828412,
+                    "1": 2.790697671257192
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 0
+                },
+                "angular_velocity": 2.77,
+                "rotation": 2.356194490192345,
+                "inverse_mass": 2.347119411431806,
+                "inverse_inertia": 25.08718173344425,
+                "restitution": 0.9,
+                "friction": 1,
+                "vertices": {
+                    "0": {
+                        "0": 0.4813664636996958,
+                        "1": 0.22127329457450573
+                    },
+                    "1": {
+                        "0": 0.4813664636996958,
+                        "1": -0.22127328927642598
+                    },
+                    "2": {
+                        "0": -0.48136645555496227,
+                        "1": -0.22127328927642598
+                    },
+                    "3": {
+                        "0": -0.48136645555496227,
+                        "1": 0.22127329457450573
+                    }
+                },
+                "n_vertices": 4,
+                "radius": 0.1,
+                "collision_mode": 1,
+                "active": true,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 1.314599483204134,
+                    "1": 2.4677002583979326
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 0
+                },
+                "angular_velocity": -4.78,
+                "rotation": 2.6179938779914944,
+                "inverse_mass": 2.347119411431806,
+                "inverse_inertia": 25.087181733444254,
+                "restitution": 0.9,
+                "friction": 1,
+                "vertices": {
+                    "0": {
+                        "0": 0.4813664636996958,
+                        "1": 0.22127329175536703
+                    },
+                    "1": {
+                        "0": 0.4813664636996958,
+                        "1": -0.22127329209556468
+                    },
+                    "2": {
+                        "0": -0.48136645555496227,
+                        "1": -0.22127329209556468
+                    },
+                    "3": {
+                        "0": -0.48136645555496227,
+                        "1": 0.22127329175536703
+                    }
+                },
+                "n_vertices": 4,
+                "radius": 0.1,
+                "collision_mode": 1,
+                "active": true,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 2.154392764857881,
+                    "1": 3.346253231182363
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 1
+                },
+                "angular_velocity": -2.02,
+                "rotation": 1.0471975511965976,
+                "inverse_mass": 2.347119411431806,
+                "inverse_inertia": 25.08718173344425,
+                "restitution": 0.9,
+                "friction": 1,
+                "vertices": {
+                    "0": {
+                        "0": 0.4813664636996958,
+                        "1": 0.22127329457450573
+                    },
+                    "1": {
+                        "0": 0.4813664636996958,
+                        "1": -0.22127328927642598
+                    },
+                    "2": {
+                        "0": -0.48136645555496227,
+                        "1": -0.22127328927642598
+                    },
+                    "3": {
+                        "0": -0.48136645555496227,
+                        "1": 0.22127329457450573
+                    }
+                },
+                "n_vertices": 4,
+                "radius": 0.1,
+                "collision_mode": 1,
+                "active": true,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 0,
+                    "1": 0
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 0
+                },
+                "angular_velocity": 0,
+                "rotation": 0,
+                "inverse_mass": 0,
+                "inverse_inertia": 0,
+                "restitution": 0,
+                "friction": 0,
+                "vertices": {
+                    "0": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "1": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "2": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "3": {
+                        "0": 0,
+                        "1": 0
+                    }
+                },
+                "n_vertices": 0,
+                "radius": 0,
+                "collision_mode": 1,
+                "active": false,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 0,
+                    "1": 0
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 0
+                },
+                "angular_velocity": 0,
+                "rotation": 0,
+                "inverse_mass": 0,
+                "inverse_inertia": 0,
+                "restitution": 0,
+                "friction": 0,
+                "vertices": {
+                    "0": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "1": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "2": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "3": {
+                        "0": 0,
+                        "1": 0
+                    }
+                },
+                "n_vertices": 0,
+                "radius": 0,
+                "collision_mode": 1,
+                "active": false,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 0,
+                    "1": 0
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 0
+                },
+                "angular_velocity": 0,
+                "rotation": 0,
+                "inverse_mass": 0,
+                "inverse_inertia": 0,
+                "restitution": 0,
+                "friction": 0,
+                "vertices": {
+                    "0": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "1": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "2": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "3": {
+                        "0": 0,
+                        "1": 0
+                    }
+                },
+                "n_vertices": 0,
+                "radius": 0,
+                "collision_mode": 1,
+                "active": false,
+                "density": 1,
+                "role": 0
+            }
+        ],
+        "circle": [
+            {
+                "position": {
+                    "0": 1.3087815173255013,
+                    "1": 3.4293698942333926
+                },
+                "velocity": {
+                    "0": 3.2,
+                    "1": -4
+                },
+                "angular_velocity": -5.55,
+                "rotation": 3.141592653589793,
+                "inverse_mass": 5.092958178940651,
+                "inverse_inertia": 325.94932345220167,
+                "restitution": 0.9,
+                "friction": 1,
+                "vertices": {
+                    "0": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "1": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "2": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "3": {
+                        "0": 0,
+                        "1": 0
+                    }
+                },
+                "n_vertices": 0,
+                "radius": 0.25,
+                "collision_mode": 1,
+                "active": true,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 2.350197409600847,
+                    "1": 4.401451682796475
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 0
+                },
+                "angular_velocity": -1.62,
+                "rotation": 1.8325957145940461,
+                "inverse_mass": 5.092958178940651,
+                "inverse_inertia": 325.94932345220167,
+                "restitution": 0.9,
+                "friction": 1,
+                "vertices": {
+                    "0": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "1": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "2": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "3": {
+                        "0": 0,
+                        "1": 0
+                    }
+                },
+                "n_vertices": 0,
+                "radius": 0.25,
+                "collision_mode": 1,
+                "active": true,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 0.9270025839793282,
+                    "1": 4.134366925064599
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 0
+                },
+                "angular_velocity": 0,
+                "rotation": 0,
+                "inverse_mass": 5.092958178940651,
+                "inverse_inertia": 325.94932345220167,
+                "restitution": 0.9,
+                "friction": 1,
+                "vertices": {
+                    "0": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "1": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "2": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "3": {
+                        "0": 0,
+                        "1": 0
+                    }
+                },
+                "n_vertices": 0,
+                "radius": 0.25,
+                "collision_mode": 1,
+                "active": true,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 3.452842377260982,
+                    "1": 3.992248062015504
+                },
+                "velocity": {
+                    "0": 3.4,
+                    "1": -2.9
+                },
+                "angular_velocity": 1.73,
+                "rotation": 1.8325957145940461,
+                "inverse_mass": 5.092958178940651,
+                "inverse_inertia": 325.94932345220167,
+                "restitution": 0.9,
+                "friction": 1,
+                "vertices": {
+                    "0": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "1": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "2": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "3": {
+                        "0": 0,
+                        "1": 0
+                    }
+                },
+                "n_vertices": 0,
+                "radius": 0.25,
+                "collision_mode": 1,
+                "active": true,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 3.1686046511627906,
+                    "1": 1.5568475452196382
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 5.1
+                },
+                "angular_velocity": 4.35,
+                "rotation": 5.235987755982989,
+                "inverse_mass": 5.092958178940651,
+                "inverse_inertia": 325.94932345220167,
+                "restitution": 0.9,
+                "friction": 1,
+                "vertices": {
+                    "0": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "1": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "2": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "3": {
+                        "0": 0,
+                        "1": 0
+                    }
+                },
+                "n_vertices": 0,
+                "radius": 0.25,
+                "collision_mode": 1,
+                "active": true,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 4.324935400516796,
+                    "1": 2.9715762273901807
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 5.1
+                },
+                "angular_velocity": -1.71,
+                "rotation": 3.141592653589793,
+                "inverse_mass": 5.092958178940651,
+                "inverse_inertia": 325.94932345220167,
+                "restitution": 0.9,
+                "friction": 1,
+                "vertices": {
+                    "0": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "1": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "2": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "3": {
+                        "0": 0,
+                        "1": 0
+                    }
+                },
+                "n_vertices": 0,
+                "radius": 0.25,
+                "collision_mode": 1,
+                "active": true,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 0,
+                    "1": 0
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 0
+                },
+                "angular_velocity": 0,
+                "rotation": 0,
+                "inverse_mass": 0,
+                "inverse_inertia": 0,
+                "restitution": 0,
+                "friction": 0,
+                "vertices": {
+                    "0": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "1": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "2": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "3": {
+                        "0": 0,
+                        "1": 0
+                    }
+                },
+                "n_vertices": 0,
+                "radius": 0,
+                "collision_mode": 1,
+                "active": false,
+                "density": 1,
+                "role": 0
+            },
+            {
+                "position": {
+                    "0": 0,
+                    "1": 0
+                },
+                "velocity": {
+                    "0": 0,
+                    "1": 0
+                },
+                "angular_velocity": 0,
+                "rotation": 0,
+                "inverse_mass": 0,
+                "inverse_inertia": 0,
+                "restitution": 0,
+                "friction": 0,
+                "vertices": {
+                    "0": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "1": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "2": {
+                        "0": 0,
+                        "1": 0
+                    },
+                    "3": {
+                        "0": 0,
+                        "1": 0
+                    }
+                },
+                "n_vertices": 0,
+                "radius": 0,
+                "collision_mode": 1,
+                "active": false,
+                "density": 1,
+                "role": 0
+            }
+        ],
+        "joint": [
+            {
+                "a_index": 0,
+                "b_index": 0,
+                "a_relative_pos": {
+                    "0": 0,
+                    "1": 0
+                },
+                "b_relative_pos": {
+                    "0": 0,
+                    "1": 0
+                },
+                "global_position": {
+                    "0": 2.5,
+                    "1": -4.8
+                },
+                "active": false,
+                "acc_impulse": {
+                    "0": 0,
+                    "1": 0
+                },
+                "acc_r_impulse": 0,
+                "motor_speed": 0,
+                "motor_power": 0,
+                "motor_on": false,
+                "motor_has_joint_limits": false,
+                "min_rotation": 0,
+                "max_rotation": 0,
+                "is_fixed_joint": false,
+                "rotation": 0,
+                "motor_binding": 0
+            },
+            {
+                "a_index": 0,
+                "b_index": 0,
+                "a_relative_pos": {
+                    "0": 0,
+                    "1": 0
+                },
+                "b_relative_pos": {
+                    "0": 0,
+                    "1": 0
+                },
+                "global_position": {
+                    "0": 2.5,
+                    "1": -4.8
+                },
+                "active": false,
+                "acc_impulse": {
+                    "0": 0,
+                    "1": 0
+                },
+                "acc_r_impulse": 0,
+                "motor_speed": 0,
+                "motor_power": 0,
+                "motor_on": false,
+                "motor_has_joint_limits": false,
+                "min_rotation": 0,
+                "max_rotation": 0,
+                "is_fixed_joint": false,
+                "rotation": 0,
+                "motor_binding": 0
+            },
+            {
+                "a_index": 0,
+                "b_index": 0,
+                "a_relative_pos": {
+                    "0": 0,
+                    "1": 0
+                },
+                "b_relative_pos": {
+                    "0": 0,
+                    "1": 0
+                },
+                "global_position": {
+                    "0": 2.5,
+                    "1": -4.8
+                },
+                "active": false,
+                "acc_impulse": {
+                    "0": 0,
+                    "1": 0
+                },
+                "acc_r_impulse": 0,
+                "motor_speed": 0,
+                "motor_power": 0,
+                "motor_on": false,
+                "motor_has_joint_limits": false,
+                "min_rotation": 0,
+                "max_rotation": 0,
+                "is_fixed_joint": false,
+                "rotation": 0,
+                "motor_binding": 0
+            },
+            {
+                "a_index": 0,
+                "b_index": 0,
+                "a_relative_pos": {
+                    "0": 0,
+                    "1": 0
+                },
+                "b_relative_pos": {
+                    "0": 0,
+                    "1": 0
+                },
+                "global_position": {
+                    "0": 2.5,
+                    "1": -4.8
+                },
+                "active": false,
+                "acc_impulse": {
+                    "0": 0,
+                    "1": 0
+                },
+                "acc_r_impulse": 0,
+                "motor_speed": 0,
+                "motor_power": 0,
+                "motor_on": false,
+                "motor_has_joint_limits": false,
+                "min_rotation": 0,
+                "max_rotation": 0,
+                "is_fixed_joint": false,
+                "rotation": 0,
+                "motor_binding": 0
+            },
+            {
+                "a_index": 0,
+                "b_index": 0,
+                "a_relative_pos": {
+                    "0": 0,
+                    "1": 0
+                },
+                "b_relative_pos": {
+                    "0": 0,
+                    "1": 0
+                },
+                "global_position": {
+                    "0": 2.5,
+                    "1": -4.8
+                },
+                "active": false,
+                "acc_impulse": {
+                    "0": 0,
+                    "1": 0
+                },
+                "acc_r_impulse": 0,
+                "motor_speed": 0,
+                "motor_power": 0,
+                "motor_on": false,
+                "motor_has_joint_limits": false,
+                "min_rotation": 0,
+                "max_rotation": 0,
+                "is_fixed_joint": false,
+                "rotation": 0,
+                "motor_binding": 0
+            },
+            {
+                "a_index": 0,
+                "b_index": 0,
+                "a_relative_pos": {
+                    "0": 0,
+                    "1": 0
+                },
+                "b_relative_pos": {
+                    "0": 0,
+                    "1": 0
+                },
+                "global_position": {
+                    "0": 2.5,
+                    "1": -4.8
+                },
+                "active": false,
+                "acc_impulse": {
+                    "0": 0,
+                    "1": 0
+                },
+                "acc_r_impulse": 0,
+                "motor_speed": 0,
+                "motor_power": 0,
+                "motor_on": false,
+                "motor_has_joint_limits": false,
+                "min_rotation": 0,
+                "max_rotation": 0,
+                "is_fixed_joint": false,
+                "rotation": 0,
+                "motor_binding": 0
+            }
+        ],
+        "thruster": [
+            {
+                "object_index": 0,
+                "relative_position": {
+                    "0": 0,
+                    "1": 0
+                },
+                "rotation": 0,
+                "power": 0,
+                "global_position": {
+                    "0": 2.5,
+                    "1": -4.8
+                },
+                "active": false,
+                "thruster_binding": 0
+            },
+            {
+                "object_index": 0,
+                "relative_position": {
+                    "0": 0,
+                    "1": 0
+                },
+                "rotation": 0,
+                "power": 0,
+                "global_position": {
+                    "0": 2.5,
+                    "1": -4.8
+                },
+                "active": false,
+                "thruster_binding": 0
+            }
+        ],
+        "collision_matrix": {
+            "0": {
+                "0": false,
+                "1": true,
+                "2": true,
+                "3": true,
+                "4": true,
+                "5": true,
+                "6": true,
+                "7": true,
+                "8": true,
+                "9": true,
+                "10": true,
+                "11": true,
+                "12": true,
+                "13": true,
+                "14": true,
+                "15": true,
+                "16": true,
+                "17": true,
+                "18": true,
+                "19": true
+            },
+            "1": {
+                "0": true,
+                "1": false,
+                "2": true,
+                "3": true,
+                "4": true,
+                "5": true,
+                "6": true,
+                "7": true,
+                "8": true,
+                "9": true,
+                "10": true,
+                "11": true,
+                "12": true,
+                "13": true,
+                "14": true,
+                "15": true,
+                "16": true,
+                "17": true,
+                "18": true,
+                "19": true
+            },
+            "2": {
+                "0": true,
+                "1": true,
+                "2": false,
+                "3": true,
+                "4": true,
+                "5": true,
+                "6": true,
+                "7": true,
+                "8": true,
+                "9": true,
+                "10": true,
+                "11": true,
+                "12": true,
+                "13": true,
+                "14": true,
+                "15": true,
+                "16": true,
+                "17": true,
+                "18": true,
+                "19": true
+            },
+            "3": {
+                "0": true,
+                "1": true,
+                "2": true,
+                "3": false,
+                "4": true,
+                "5": true,
+                "6": true,
+                "7": true,
+                "8": true,
+                "9": true,
+                "10": true,
+                "11": true,
+                "12": true,
+                "13": true,
+                "14": true,
+                "15": true,
+                "16": true,
+                "17": true,
+                "18": true,
+                "19": true
+            },
+            "4": {
+                "0": true,
+                "1": true,
+                "2": true,
+                "3": true,
+                "4": false,
+                "5": true,
+                "6": true,
+                "7": true,
+                "8": true,
+                "9": true,
+                "10": true,
+                "11": true,
+                "12": true,
+                "13": true,
+                "14": true,
+                "15": true,
+                "16": true,
+                "17": true,
+                "18": true,
+                "19": true
+            },
+            "5": {
+                "0": true,
+                "1": true,
+                "2": true,
+                "3": true,
+                "4": true,
+                "5": false,
+                "6": true,
+                "7": true,
+                "8": true,
+                "9": true,
+                "10": true,
+                "11": true,
+                "12": true,
+                "13": true,
+                "14": true,
+                "15": true,
+                "16": true,
+                "17": true,
+                "18": true,
+                "19": true
+            },
+            "6": {
+                "0": true,
+                "1": true,
+                "2": true,
+                "3": true,
+                "4": true,
+                "5": true,
+                "6": false,
+                "7": true,
+                "8": true,
+                "9": true,
+                "10": true,
+                "11": true,
+                "12": true,
+                "13": true,
+                "14": true,
+                "15": true,
+                "16": true,
+                "17": true,
+                "18": true,
+                "19": true
+            },
+            "7": {
+                "0": true,
+                "1": true,
+                "2": true,
+                "3": true,
+                "4": true,
+                "5": true,
+                "6": true,
+                "7": false,
+                "8": true,
+                "9": true,
+                "10": true,
+                "11": true,
+                "12": true,
+                "13": true,
+                "14": true,
+                "15": true,
+                "16": true,
+                "17": true,
+                "18": true,
+                "19": true
+            },
+            "8": {
+                "0": true,
+                "1": true,
+                "2": true,
+                "3": true,
+                "4": true,
+                "5": true,
+                "6": true,
+                "7": true,
+                "8": false,
+                "9": true,
+                "10": true,
+                "11": true,
+                "12": true,
+                "13": true,
+                "14": true,
+                "15": true,
+                "16": true,
+                "17": true,
+                "18": true,
+                "19": true
+            },
+            "9": {
+                "0": true,
+                "1": true,
+                "2": true,
+                "3": true,
+                "4": true,
+                "5": true,
+                "6": true,
+                "7": true,
+                "8": true,
+                "9": false,
+                "10": true,
+                "11": true,
+                "12": true,
+                "13": true,
+                "14": true,
+                "15": true,
+                "16": true,
+                "17": true,
+                "18": true,
+                "19": true
+            },
+            "10": {
+                "0": true,
+                "1": true,
+                "2": true,
+                "3": true,
+                "4": true,
+                "5": true,
+                "6": true,
+                "7": true,
+                "8": true,
+                "9": true,
+                "10": false,
+                "11": true,
+                "12": true,
+                "13": true,
+                "14": true,
+                "15": true,
+                "16": true,
+                "17": true,
+                "18": true,
+                "19": true
+            },
+            "11": {
+                "0": true,
+                "1": true,
+                "2": true,
+                "3": true,
+                "4": true,
+                "5": true,
+                "6": true,
+                "7": true,
+                "8": true,
+                "9": true,
+                "10": true,
+                "11": false,
+                "12": true,
+                "13": true,
+                "14": true,
+                "15": true,
+                "16": true,
+                "17": true,
+                "18": true,
+                "19": true
+            },
+            "12": {
+                "0": true,
+                "1": true,
+                "2": true,
+                "3": true,
+                "4": true,
+                "5": true,
+                "6": true,
+                "7": true,
+                "8": true,
+                "9": true,
+                "10": true,
+                "11": true,
+                "12": false,
+                "13": true,
+                "14": true,
+                "15": true,
+                "16": true,
+                "17": true,
+                "18": true,
+                "19": true
+            },
+            "13": {
+                "0": true,
+                "1": true,
+                "2": true,
+                "3": true,
+                "4": true,
+                "5": true,
+                "6": true,
+                "7": true,
+                "8": true,
+                "9": true,
+                "10": true,
+                "11": true,
+                "12": true,
+                "13": false,
+                "14": true,
+                "15": true,
+                "16": true,
+                "17": true,
+                "18": true,
+                "19": true
+            },
+            "14": {
+                "0": true,
+                "1": true,
+                "2": true,
+                "3": true,
+                "4": true,
+                "5": true,
+                "6": true,
+                "7": true,
+                "8": true,
+                "9": true,
+                "10": true,
+                "11": true,
+                "12": true,
+                "13": true,
+                "14": false,
+                "15": true,
+                "16": true,
+                "17": true,
+                "18": true,
+                "19": true
+            },
+            "15": {
+                "0": true,
+                "1": true,
+                "2": true,
+                "3": true,
+                "4": true,
+                "5": true,
+                "6": true,
+                "7": true,
+                "8": true,
+                "9": true,
+                "10": true,
+                "11": true,
+                "12": true,
+                "13": true,
+                "14": true,
+                "15": false,
+                "16": true,
+                "17": true,
+                "18": true,
+                "19": true
+            },
+            "16": {
+                "0": true,
+                "1": true,
+                "2": true,
+                "3": true,
+                "4": true,
+                "5": true,
+                "6": true,
+                "7": true,
+                "8": true,
+                "9": true,
+                "10": true,
+                "11": true,
+                "12": true,
+                "13": true,
+                "14": true,
+                "15": true,
+                "16": false,
+                "17": true,
+                "18": true,
+                "19": true
+            },
+            "17": {
+                "0": true,
+                "1": true,
+                "2": true,
+                "3": true,
+                "4": true,
+                "5": true,
+                "6": true,
+                "7": true,
+                "8": true,
+                "9": true,
+                "10": true,
+                "11": true,
+                "12": true,
+                "13": true,
+                "14": true,
+                "15": true,
+                "16": true,
+                "17": false,
+                "18": true,
+                "19": true
+            },
+            "18": {
+                "0": true,
+                "1": true,
+                "2": true,
+                "3": true,
+                "4": true,
+                "5": true,
+                "6": true,
+                "7": true,
+                "8": true,
+                "9": true,
+                "10": true,
+                "11": true,
+                "12": true,
+                "13": true,
+                "14": true,
+                "15": true,
+                "16": true,
+                "17": true,
+                "18": false,
+                "19": true
+            },
+            "19": {
+                "0": true,
+                "1": true,
+                "2": true,
+                "3": true,
+                "4": true,
+                "5": true,
+                "6": true,
+                "7": true,
+                "8": true,
+                "9": true,
+                "10": true,
+                "11": true,
+                "12": true,
+                "13": true,
+                "14": true,
+                "15": true,
+                "16": true,
+                "17": true,
+                "18": true,
+                "19": false
+            }
+        },
+        "acc_rr_manifolds": [
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            }
+        ],
+        "acc_cr_manifolds": [
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            }
+        ],
+        "acc_cc_manifolds": [
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            },
+            {
+                "normal": {
+                    "0": 0,
+                    "1": 0
+                },
+                "penetration": 0,
+                "collision_point": {
+                    "0": 0,
+                    "1": 0
+                },
+                "active": false,
+                "restitution_velocity_target": 0,
+                "acc_impulse_normal": 0,
+                "acc_impulse_tangent": 0
+            }
+        ],
+        "gravity": {
+            "0": 0,
+            "1": -9.81
+        }
+    },
+    "env_params": {
+        "dt": 0.016666666666666666,
+        "slop": 0.01,
+        "baumgarte_coefficient_joints_v": 2,
+        "baumgarte_coefficient_joints_p": 0.7,
+        "baumgarte_coefficient_fjoint_av": 2,
+        "baumgarte_coefficient_rjoint_limit_av": 5,
+        "baumgarte_coefficient_collision": 0.2,
+        "joint_stiffness": 0.6,
+        "clip_position": 15,
+        "clip_velocity": 100,
+        "clip_angular_velocity": 50,
+        "base_motor_speed": 6,
+        "base_motor_power": 900,
+        "base_thruster_power": 10,
+        "motor_decay_coefficient": 0.1,
+        "motor_joint_limit": 0.1,
+        "base_friction": 0.4,
+        "pixels_per_unit": 100,
+        "max_timesteps": 256,
+        "dense_reward_scale": 1,
+        "num_shape_roles": 4
+    },
+    "static_env_params": {
+        "num_polygons": 12,
+        "num_circles": 8,
+        "num_joints": 6,
+        "num_thrusters": 2,
+        "max_polygon_vertices": 4,
+        "num_solver_iterations": 10,
+        "solver_batch_size": 16,
+        "do_warm_starting": true,
+        "num_static_fixated_polys": 4,
+        "screen_dim": {
+            "0": 500,
+            "1": 500
+        },
+        "max_shape_size": 2,
+        "num_motor_bindings": 4,
+        "num_thruster_bindings": 2,
+        "frame_skip": 1
+    },
+    "version": "1.0.0"
+}

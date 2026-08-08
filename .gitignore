@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv*/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.ipynb_checkpoints/
+
+# Experiment tracking
+wandb/
+
+# Generated plot data
+plots/*/artifacts/
+*.duckdb
+*.db
+*.wal
+
+# OS
+.DS_Store
