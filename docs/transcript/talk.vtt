@@ -1,0 +1,197 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.310
+Hi, I’m Hampus Linander.
+
+00:00:03.520 --> 00:00:05.040
+I’m presenting our work on
+
+00:00:05.040 --> 00:00:08.710
+soft geometric inductive bias for object centric
+dynamics.
+
+00:00:09.040 --> 00:00:12.300
+In this work, we try to answer the question on
+
+00:00:12.300 --> 00:00:16.500
+whether geometric structure can help, even when
+exact symmetry
+
+00:00:16.500 --> 00:00:19.390
+or equivariance is broken in the underlying
+system.
+
+00:00:20.980 --> 00:00:24.060
+We target world models predicting future states
+
+00:00:24.060 --> 00:00:27.130
+of dynamical systems with interacting objects.
+
+00:00:27.940 --> 00:00:29.470
+In real-world data,
+
+00:00:30.340 --> 00:00:32.820
+boundaries and directional forces can break
+
+00:00:32.820 --> 00:00:35.890
+the idealized symmetries of the underlying
+physical system.
+
+00:00:36.460 --> 00:00:39.300
+For example, in a system of
+
+00:00:39.300 --> 00:00:42.730
+3D particles interacting through their
+electrical charge,
+
+00:00:43.300 --> 00:00:45.720
+an external vertical confining force
+
+00:00:45.720 --> 00:00:49.320
+can break the underlying roto-translational
+symmetry
+
+00:00:49.320 --> 00:00:51.610
+in the underlying physical dynamics.
+
+00:00:53.500 --> 00:00:55.380
+To model these types of systems,
+
+00:00:55.380 --> 00:00:59.230
+we introduce a transformer model with a soft
+geometric bias.
+
+00:01:01.900 --> 00:01:04.390
+Object states become Clifford multivectors.
+
+00:01:04.660 --> 00:01:07.860
+We embed each object’s position, velocity, and
+
+00:01:07.860 --> 00:01:10.630
+other state variables in a shared geometric
+algebra.
+
+00:01:11.020 --> 00:01:14.580
+The transformer learns interactions between
+these object tokens
+
+00:01:14.580 --> 00:01:17.710
+and then decodes the future predicted states.
+
+00:01:20.800 --> 00:01:23.400
+Geometry here enters both in the representation
+
+00:01:23.400 --> 00:01:25.330
+and in the network operations.
+
+00:01:26.380 --> 00:01:29.340
+In this way, we create a geometrical structure
+
+00:01:29.340 --> 00:01:31.510
+without enforcing exact equivariance.
+
+00:01:34.300 --> 00:01:37.320
+When the symmetry-breaking force in this system
+increases,
+
+00:01:37.320 --> 00:01:41.290
+the error of exactly equivariant models also
+increases.
+
+00:01:42.040 --> 00:01:45.600
+In contrast, the soft Clifford transformer
+
+00:01:45.600 --> 00:01:47.820
+performs as well as the equivariant models
+
+00:01:47.820 --> 00:01:49.060
+when the symmetry is exact,
+
+00:01:49.060 --> 00:01:52.740
+but also leads the unstructured vanilla
+transformer
+
+00:01:52.740 --> 00:01:55.450
+as the symmetry-breaking force increases.
+
+00:01:58.000 --> 00:02:00.670
+Even in the case of exact symmetry,
+
+00:02:01.420 --> 00:02:05.040
+the soft Clifford transformer provides an
+efficient learner
+
+00:02:05.040 --> 00:02:06.370
+when we scale up data.
+
+00:02:06.820 --> 00:02:09.960
+And in terms of rollout error,
+
+00:02:09.960 --> 00:02:11.940
+the model can outperform even
+
+00:02:11.940 --> 00:02:13.990
+the exactly equivariant model in this scenario.
+
+00:02:16.720 --> 00:02:18.600
+We also evaluate our system on
+
+00:02:18.600 --> 00:02:20.410
+2D rigid bodies with collisions.
+
+00:02:21.100 --> 00:02:23.520
+Here, the walls and gravity
+
+00:02:23.520 --> 00:02:26.220
+break the underlying roto-translation symmetry
+
+00:02:26.220 --> 00:02:27.670
+of the physical system.
+
+00:02:29.140 --> 00:02:31.440
+Our soft Clifford transformer outperforms
+
+00:02:31.440 --> 00:02:32.880
+the exactly equivariant models
+
+00:02:32.880 --> 00:02:35.410
+and the unstructured vanilla transformer.
+
+00:02:37.840 --> 00:02:39.960
+Finally, we also evaluate our model on
+
+00:02:39.960 --> 00:02:41.530
+real-world driving trajectories.
+
+00:02:41.980 --> 00:02:45.790
+In this problem, there is a strong geometric
+inductive bias.
+
+00:02:46.180 --> 00:02:49.330
+And the exactly equivariant models perform very
+well here.
+
+00:02:50.500 --> 00:02:53.280
+Our soft Clifford transformer still outperforms
+
+00:02:53.280 --> 00:02:55.390
+the unstructured vanilla transformer.
+
+00:02:58.060 --> 00:02:59.460
+So in conclusion,
+
+00:02:59.460 --> 00:03:02.170
+when you want to go beyond exact equivariance,
+
+00:03:02.260 --> 00:03:05.290
+geometric structure helps when exact symmetry
+fails.
+
+00:03:05.860 --> 00:03:07.620
+Thanks a lot for listening and
+
+00:03:07.620 --> 00:03:10.080
+looking forward to discussions at the poster.
+
+00:03:10.080 --> 00:03:10.750
+See you there.

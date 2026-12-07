@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a192a">
+  <meta name="description" content="We introduce a transformer model with a soft geometric bias for world models predicting future states of dynamical systems with interacting objects.">
+  <title>Soft Geometric Inductive Bias for Object Centric Dynamics · NeurIPS 2026</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="project.css?v=9">
+  <script src="clifford-demo.js?v=3" defer></script>
+  <script src="assets/trajectory.js" defer></script>
+  <script src="site.js?v=3" defer></script>
+</head>
+<body>
+<a class="skip" href="#overview">Skip to overview</a>
+<nav class="section-menu" aria-label="Project navigation">
+  <a href="#home" aria-current="location">Home</a>
+  <a href="#overview">Overview</a>
+  <a href="#method">Method</a>
+  <a href="#results">Results</a>
+  <a href="#cite">Cite</a>
+</nav>
+<main id="top">
+<section class="hero" aria-labelledby="title"><div class="shell hero-grid">
+  <div class="hero-text">
+    <div class="venue">NeurIPS 2026</div>
+    <h1 id="title">Soft Geometric<br>Inductive Bias <em>for Object Centric Dynamics</em></h1>
+    <div class="byline">
+      <p class="authors"><span>Hampus Linander<sup>1</sup></span><span>Conor Heins<sup>2</sup></span><span>Alexander Tschantz<sup>3</sup></span><span>Marco Perin<sup>4</sup></span><span>Christopher L. Buckley<sup>3</sup></span></p>
+      <p class="affils"><span><sup>1</sup> Chalmers University of Technology &amp; University of Gothenburg</span><span><sup>2</sup> Max Planck Institute of Animal Behavior</span><span><sup>3</sup> University of Sussex</span><span><sup>4</sup> Kodamai</span></p>
+    </div>
+    <p>Can geometric structure help when exact symmetry or equivariance is broken in the underlying system? Yes!</p>
+    <div class="actions">
+      <a class="action primary" href="assets/paper.pdf"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.7h6l4 4v10.6H5z M11 3v4h4 M7.6 10.2h4.8m-4.8 2.9h4.8"/></svg>Paper</a>
+      <a class="action" href="https://github.com/hlinander/soft-geometric-inductive-bias"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m6.5 6-4 4 4 4m7-8 4 4-4 4m-2-10-3 12"/></svg>Code</a>
+      <a class="action" href="transcript/index.html#recording"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3.5h14v13H3z M8 7l5 3-5 3z"/></svg>Talk · 3:12</a>
+    </div>
+  </div>
+  <figure id="home" class="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-head">
+      <span id="viewer-title">Charged 3D particles</span>
+      <span id="static-confinement" class="mono mode">Exact (k<sub>z</sub> = 0)</span>
+      <fieldset id="confinement" class="confinement" hidden>
+        <legend class="sr">Rotational symmetry</legend>
+        <label><input type="radio" name="kz" value="0" checked><span>Exact (k<sub>z</sub> = 0)</span><span class="sr">, no confining force</span></label>
+        <label><input type="radio" name="kz" value="10" aria-describedby="confinement-note"><span>Broken (k<sub>z</sub> = 10)</span><span class="sr">, vertical confining force</span></label>
+      </fieldset>
+    </div>
+    <div class="viewport"><img id="fallback" src="assets/cover_nbody_trails.png" alt="Simulated trajectories of five charged particles without confinement"><canvas id="trajectory" role="img" aria-label="Ground-truth trajectories of five charged particles in three dimensions, cyan for positive charge and orange for negative charge" hidden></canvas></div>
+    <p id="confinement-note">Rototranslational symmetry broken by confining force</p>
+    <div class="viewer-legend" role="group" aria-label="Particle charges"><span><i class="key-dot plus"></i>Positive charge</span><span><i class="key-dot minus"></i>Negative charge</span></div>
+    <div class="playback" id="playback" hidden><button type="button" id="play" aria-label="Play trajectory"><span class="play-symbol" aria-hidden="true"></span></button><label class="sr" for="frame">Trajectory frame</label><input id="frame" type="range" min="0" max="249" value="182"></div>
+  </figure>
+</div></section>
+<section class="shell section paired" id="overview" aria-labelledby="overview-title">
+  <div class="words">
+    <p class="kicker">Overview</p>
+    <h2 id="overview-title">World models for interacting objects</h2>
+    <p>We target world models predicting future states of dynamical systems with interacting objects. In real-world data, boundaries and directional forces can break the idealized symmetries of the underlying physical system.</p>
+    <p>In a system of 3D particles interacting through their electrical charge, an external vertical confining force breaks the underlying roto-translational symmetry.</p>
+  </div>
+  <figure class="exhibit">
+    <div class="compare-labels"><span>Exact (k<sub>z</sub> = 0)</span><span>Broken (k<sub>z</sub> = 10)</span></div>
+    <video controls playsinline loop preload="none" poster="assets/nbody_ground_truth_unconfined_vs_confined.jpg" src="assets/nbody_ground_truth_unconfined_vs_confined.mp4" aria-label="Charged particles without confinement (kz = 0, left) and with vertical confinement (kz = 10, right)"></video>
+  </figure>
+</section>
+
+<section class="method-section" id="method" aria-labelledby="method-title">
+  <div class="shell section paired method">
+    <div class="words">
+      <p class="kicker">Method</p>
+      <h2 id="method-title">Object states become Clifford multivectors</h2>
+      <p>We introduce a transformer model with a soft geometric bias. We embed each object’s position, velocity, and other state variables in a shared geometric algebra.</p>
+      <p>The transformer learns interactions between these object tokens and then decodes the future predicted states.</p>
+    </div>
+    <figure class="exhibit">
+      <img src="assets/architecture_object_flow.png" loading="lazy" alt="An input sequence of object states is embedded into multivectors. A Clifford transformer updates the object tokens and a decoder predicts the next states.">
+    </figure>
+  </div>
+  <section class="shell architecture" id="architecture" aria-labelledby="architecture-title">
+    <h3 id="architecture-title">Inside the Clifford transformer</h3>
+    <p>The highlighted <b>CliffordLinear</b> box projects each object’s normalized features into a query (Q), key (K) and value (V) for geometric attention. Each projection learns its own weights. The <b>CliffordMLP</b> also uses Clifford linear layers with their own weights.</p>
+    <div class="architecture-grid">
+      <figure class="exhibit block-diagram">
+        <a href="assets/clifford-transformer-block.png">
+          <span class="projection-diagram">
+            <img src="assets/clifford-transformer-block.png" width="1680" height="1434" loading="lazy" alt="Inside the repeated block, the highlighted CliffordLinear layer sits between EquiLayerNorm and the Q, K and V inputs to GeometricAttention. A residual connection and CliffordMLP follow.">
+          </span>
+          <span class="diagram-zoom">Enlarge original diagram</span>
+        </a>
+      </figure>
+      <section class="weight-demo" id="weight-demo" aria-labelledby="weight-title">
+        <h4 id="weight-title">One soft layer, two choices of weight</h4>
+        <p>Inside the highlighted <b>CliffordLinear</b> query projection, the linear map from one input channel to one output channel takes the geometric product of its learned weight <i>w</i> and the input <i>x</i>.</p>
+        <math class="layer-definition" display="block" aria-label="S sub w of x equals the geometric product of w and x">
+          <mrow><msub><mi>S</mi><mi>w</mi></msub><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mi>w</mi><mo>⋆</mo><mi>x</mi></mrow>
+        </math>
+        <p>A scalar weight makes the layer exactly equivariant. Try both weights with the unit vector <i>x</i> = e₁.</p>
+        <p id="weight-example">At 90° the scalar weight <i>w</i> = 1 gives e₂ in both orders. With <i>w</i> = e₁, rotating the input gives the bivector e₁₂, while rotating the output gives the scalar 1.</p>
+        <div class="weight-controls" hidden>
+          <fieldset class="weight-choice">
+            <legend>Layer weight <i>w</i></legend>
+            <label><input type="radio" name="clifford-weight" value="scalar" checked><span>Scalar · 1</span></label>
+            <label><input type="radio" name="clifford-weight" value="vector"><span>Vector · e₁</span></label>
+          </fieldset>
+          <div class="angle-control">
+            <span class="angle-dial" aria-hidden="true"><i></i></span>
+            <label for="weight-angle">Rotation angle <span id="angle-value" aria-hidden="true">90°</span></label>
+            <input type="range" id="weight-angle" min="0" max="360" step="5" value="90">
+          </div>
+          <div class="rotation-paths">
+            <div>
+              <h5>Rotate the input</h5>
+              <span class="path-rule"><i>S</i><sub>w</sub>(<i>R</i><sub>θ</sub> <i>x</i>)</span>
+              <span class="path-value" id="input-rotation-result"></span>
+            </div>
+            <div>
+              <h5>Rotate the output</h5>
+              <span class="path-rule"><i>R</i><sub>θ</sub> <i>S</i><sub>w</sub>(<i>x</i>)</span>
+              <span class="path-value" id="output-rotation-result"></span>
+            </div>
+          </div>
+          <div class="coefficient-plot" aria-hidden="true">
+            <div class="coefficient-scale"><span>+1</span><span>0</span><span>−1</span></div>
+            <div class="coefficient-groups"></div>
+          </div>
+          <p class="rotation-verdict" role="status"><strong></strong> <span></span></p>
+        </div>
+      </section>
+    </div>
+  </section>
+</section>
+
+<section class="shell section results" id="results" aria-labelledby="results-title">
+  <p class="kicker">Results</p>
+  <h2 id="results-title">Predicting future states</h2>
+  <div class="tabs" aria-label="Experiments">
+    <a href="#particles">3D particles</a>
+    <a href="#kinetix">2D rigid bodies</a>
+    <a href="#waymo">Driving trajectories</a>
+  </div>
+
+  <article id="particles" class="panel">
+    <div class="finding">
+      <h3>Rototranslational symmetry broken by confining force</h3>
+      <p>As the symmetry-breaking force increases, the error of exactly equivariant models also increases. Here the soft Clifford transformer leads the unstructured vanilla transformer and outperforms the equivariant models.</p>
+    </div>
+    <div class="evidence">
+      <figure class="exhibit">
+        <img class="error-plot" src="assets/recording_confinement_error.png" loading="lazy" alt="As confinement strengthens, exact Clifford rollout error increases while soft Clifford error stays low. EGNN diverges at stronger confinement.">
+      </figure>
+      <figure class="exhibit">
+        <div class="rollout">
+          <video controls playsinline loop preload="none" poster="assets/nbody_workshop_rollout_kz10_compact.jpg" src="assets/nbody_workshop_rollout_kz10_compact.mp4" aria-label="Ground truth and rollout predictions from exact Clifford, soft Clifford, transformer, and EGNN"></video>
+          <div class="roll-labels" aria-hidden="true"><b>Ground truth</b><b>Exact Clifford</b><b>Soft Clifford</b><b>Transformer</b><b>EGNN</b></div>
+        </div>
+        <figcaption>k<sub>z</sub> = 10</figcaption>
+      </figure>
+    </div>
+    <div class="result-grid">
+      <div>
+        <h3>When the symmetry is exact</h3>
+        <p>The soft Clifford transformer performs as well as the equivariant models. When we scale up data, the model can outperform even the exactly equivariant model in terms of rollout error.</p>
+      </div>
+      <figure class="exhibit">
+        <img src="assets/recording_data_scaling.png" loading="lazy" alt="Rollout error with 3,000, 6,000, and 10,000 training trajectories. Soft Clifford reaches the lowest mean at the two larger sizes.">
+      </figure>
+    </div>
+  </article>
+
+  <article id="kinetix" class="panel">
+    <div class="finding">
+      <h3>2D rigid bodies with collisions</h3>
+      <p>Here, the walls and gravity break the underlying roto-translation symmetry of the physical system. Our soft Clifford transformer outperforms the unstructured vanilla transformer.</p>
+    </div>
+    <div class="evidence">
+      <figure class="exhibit">
+        <video class="square" controls playsinline loop preload="none" poster="assets/kinetix_ground_truth.jpg" src="assets/kinetix_ground_truth.mp4" aria-label="Nine simulated sequences of moving 2D rigid bodies colliding with walls"></video>
+      </figure>
+      <figure class="exhibit">
+        <img src="assets/recording_kinetix.png" loading="lazy" alt="Mean 10-step error on wall collisions is lowest for soft Clifford, followed by E-Clifford and the standard transformer.">
+      </figure>
+    </div>
+  </article>
+
+  <article id="waymo" class="panel">
+    <div class="finding">
+      <h3>Real-world driving trajectories</h3>
+      <p>In this problem, there is a strong geometric inductive bias, and the exactly equivariant models perform very well. Our soft Clifford transformer still outperforms the unstructured vanilla transformer.</p>
+    </div>
+    <div class="evidence">
+      <figure class="exhibit">
+        <img class="scene" src="assets/womd_scene.png" loading="lazy" alt="An example road intersection with vehicle, cyclist, and pedestrian trajectories.">
+      </figure>
+      <figure class="exhibit">
+        <img src="assets/recording_womd.png" loading="lazy" alt="Three-second average displacement error is 1.27 metres for soft Clifford and 1.49 for the standard transformer. The equivariant Clifford model reaches 1.07 metres.">
+      </figure>
+    </div>
+  </article>
+</section>
+
+<section class="conclusion" aria-labelledby="conclusion-title">
+  <div class="shell">
+    <h2 id="conclusion-title">Beyond exact equivariance</h2>
+    <p>Geometric structure helps when exact symmetry fails.</p>
+  </div>
+</section>
+
+<section class="citation" id="cite"><div class="shell section cite-grid"><div><p class="kicker">Citation</p><h2>Cite this work</h2><p>NeurIPS 2026</p><a class="text-link" href="https://neurips.cc/virtual/2026/poster/155147">View at NeurIPS</a></div>
+<div class="bib"><div class="bib-head"><span>BibTeX</span><button id="copy" type="button" hidden>Copy citation</button><span class="sr" id="copy-state" role="status"></span></div>
+<pre><code id="bibtex">@inproceedings{linander2026soft,
+  title = {Soft Geometric Inductive Bias for Object Centric Dynamics},
+  author = {Linander, Hampus and Heins, Conor and Tschantz, Alexander and Perin, Marco and Buckley, Christopher L.},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year = {2026},
+  url = {https://neurips.cc/virtual/2026/poster/155147}
+}</code></pre></div></div></section>
+</main>
+<footer><div class="shell footer"><a href="mailto:linander@chalmers.se">Contact the authors</a></div></footer>
+</body>
+</html>

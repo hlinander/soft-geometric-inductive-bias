@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soft geometric inductive bias for object centric dynamics</title>
+  <meta name="description" content="In this work, we try to answer the question on whether geometric structure can help, even when exact symmetry or equivariance is broken in the underlying system.">
+  <meta name="theme-color" content="#0b2032">
+  <link rel="stylesheet" href="transcript.css">
+  <script defer src="transcript.js"></script>
+</head>
+<body>
+  <a class="skip" href="#our-work">Our work</a>
+  <main>
+    <header class="hero">
+      <div class="wrap opening">
+        <div>
+          <h1><a href="../assets/paper.pdf">Soft geometric<br>inductive bias <em>for object centric dynamics</em></a></h1>
+        </div>
+        <img class="trails" src="../assets/cover_nbody_trails.png" width="1440" height="1110" alt="">
+      </div>
+    </header>
+    <div class="wrap reading">
+      <aside class="media">
+        <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> Back to project</a>
+        <video id="recording" controls playsinline preload="metadata" width="1440" height="810" poster="cover.jpg" aria-label="Soft geometric inductive bias for object centric dynamics">
+          <source src="presentation.mp4" type="video/mp4">
+          <track src="talk.vtt" kind="captions" srclang="en" label="English">
+        </video>
+        <nav class="chapters" aria-label="In this work">
+          <a href="#our-work" data-start="0.000"><span>Our work</span><time>0:00</time></a>
+          <a href="#world-models" data-start="20.980"><span>World models</span><time>0:20</time></a>
+          <a href="#geometric-bias" data-start="53.500"><span>A soft geometric bias</span><time>0:53</time></a>
+          <a href="#symmetry-breaking" data-start="94.300"><span>The symmetry-breaking force</span><time>1:34</time></a>
+          <a href="#exact-symmetry" data-start="118.000"><span>Exact symmetry</span><time>1:58</time></a>
+          <a href="#rigid-bodies" data-start="136.720"><span>2D rigid bodies with collisions</span><time>2:16</time></a>
+          <a href="#driving" data-start="157.840"><span>Real-world driving trajectories</span><time>2:37</time></a>
+          <a href="#beyond" data-start="178.060"><span>Beyond exact equivariance</span><time>2:58</time></a>
+        </nav>
+      </aside>
+      <article aria-label="Talk transcript">
+        <section class="passage" id="our-work" data-start="0.000" aria-labelledby="our-work-title">
+      <header><h2 id="our-work-title">Our work</h2><button class="jump" type="button" data-seek="0.000" aria-label="Our work · 0:00" hidden><span aria-hidden="true">▶</span> 0:00</button></header>
+      <p>Hi, I’m Hampus Linander.</p>
+<p>In this work, we try to answer the question on whether geometric structure can help, even when exact symmetry or equivariance is broken in the underlying system.</p>
+    </section>
+    <section class="passage" id="world-models" data-start="20.980" aria-labelledby="world-models-title">
+      <header><h2 id="world-models-title">World models</h2><button class="jump" type="button" data-seek="20.980" aria-label="World models · 0:20" hidden><span aria-hidden="true">▶</span> 0:20</button></header>
+      <p>We target world models predicting future states of dynamical systems with interacting objects. In real-world data, boundaries and directional forces can break the idealized symmetries of the underlying physical system.</p>
+<p>For example, in a system of 3D particles interacting through their electrical charge, an external vertical confining force can break the underlying roto-translational symmetry in the underlying physical dynamics.</p>
+    </section>
+    <section class="passage" id="geometric-bias" data-start="53.500" aria-labelledby="geometric-bias-title">
+      <header><h2 id="geometric-bias-title">A soft geometric bias</h2><button class="jump" type="button" data-seek="53.500" aria-label="A soft geometric bias · 0:53" hidden><span aria-hidden="true">▶</span> 0:53</button></header>
+      <p>To model these types of systems, we introduce a transformer model with a soft geometric bias. Object states become Clifford multivectors.</p>
+<p>We embed each object’s position, velocity, and other state variables in a shared geometric algebra. The transformer learns interactions between these object tokens and then decodes the future predicted states.</p>
+<p>Geometry here enters both in the representation and in the network operations. In this way, we create a geometrical structure without enforcing exact equivariance.</p>
+    </section>
+    <section class="passage" id="symmetry-breaking" data-start="94.300" aria-labelledby="symmetry-breaking-title">
+      <header><h2 id="symmetry-breaking-title">The symmetry-breaking force</h2><button class="jump" type="button" data-seek="94.300" aria-label="The symmetry-breaking force · 1:34" hidden><span aria-hidden="true">▶</span> 1:34</button></header>
+      <p>When the symmetry-breaking force in this system increases, the error of exactly equivariant models also increases.</p>
+<p>In contrast, the soft Clifford transformer performs as well as the equivariant models when the symmetry is exact, but also leads the unstructured vanilla transformer as the symmetry-breaking force increases.</p>
+    </section>
+    <section class="passage" id="exact-symmetry" data-start="118.000" aria-labelledby="exact-symmetry-title">
+      <header><h2 id="exact-symmetry-title">Exact symmetry</h2><button class="jump" type="button" data-seek="118.000" aria-label="Exact symmetry · 1:58" hidden><span aria-hidden="true">▶</span> 1:58</button></header>
+      <p>Even in the case of exact symmetry, the soft Clifford transformer provides an efficient learner when we scale up data.</p>
+<p>And in terms of rollout error, the model can outperform even the exactly equivariant model in this scenario.</p>
+    </section>
+    <section class="passage" id="rigid-bodies" data-start="136.720" aria-labelledby="rigid-bodies-title">
+      <header><h2 id="rigid-bodies-title">2D rigid bodies with collisions</h2><button class="jump" type="button" data-seek="136.720" aria-label="2D rigid bodies with collisions · 2:16" hidden><span aria-hidden="true">▶</span> 2:16</button></header>
+      <p>We also evaluate our system on 2D rigid bodies with collisions.</p>
+<p>Here, the walls and gravity break the underlying roto-translation symmetry of the physical system.</p>
+<p>Our soft Clifford transformer outperforms the exactly equivariant models and the unstructured vanilla transformer.</p>
+    </section>
+    <section class="passage" id="driving" data-start="157.840" aria-labelledby="driving-title">
+      <header><h2 id="driving-title">Real-world driving trajectories</h2><button class="jump" type="button" data-seek="157.840" aria-label="Real-world driving trajectories · 2:37" hidden><span aria-hidden="true">▶</span> 2:37</button></header>
+      <p>Finally, we also evaluate our model on real-world driving trajectories.</p>
+<p>In this problem, there is a strong geometric inductive bias. And the exactly equivariant models perform very well here.</p>
+<p>Our soft Clifford transformer still outperforms the unstructured vanilla transformer.</p>
+    </section>
+    <section class="passage" id="beyond" data-start="178.060" aria-labelledby="beyond-title">
+      <header><h2 id="beyond-title">Beyond exact equivariance</h2><button class="jump" type="button" data-seek="178.060" aria-label="Beyond exact equivariance · 2:58" hidden><span aria-hidden="true">▶</span> 2:58</button></header>
+      <p>So in conclusion, when you want to go beyond exact equivariance, geometric structure helps when exact symmetry fails.</p>
+<p>Thanks a lot for listening and looking forward to discussions at the poster. See you there.</p>
+    </section>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

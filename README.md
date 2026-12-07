@@ -5,6 +5,8 @@ This repository contains the official code for
 
 by *Hampus Linander, Conor Heins, Marco Perin, Alexander Tschantz, Christopher L. Buckley*
 
+[Project page](https://hlinander.github.io/soft-geometric-inductive-bias/)
+
 ## Dependencies
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/).
